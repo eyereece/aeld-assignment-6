@@ -42,7 +42,8 @@
                 "oe-fragments": [
                     "machine/qemuarm64",
                     "distro/poky",
-                    "meta-aesd/rm-work"
+                    "meta-aesd/rm-work",
+                    "meta-aesd/build-limits"
                 ],
                 "bb-env-passthrough-additions": [
                     "SSTATE_DIR",
